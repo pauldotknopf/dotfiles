@@ -51,8 +51,14 @@
     oldMoved = blue
 [push]
 	autoSetupRemote = true
+{{- if contains "alliedbenefit.com" .chezmoi.fqdnHostname }}
+[credential]
+	helper = 
+	helper = store
+{{- else }}
 [credential]
 	helper = 
 	helper = /usr/local/share/gcm-core/git-credential-manager
+{{- end }}
 [credential "https://dev.azure.com"]
 	useHttpPath = true
