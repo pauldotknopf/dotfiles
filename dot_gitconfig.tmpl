@@ -1,6 +1,12 @@
+{{- if contains "alliedbenefit.com" .chezmoi.fqdnHostname }}
+[user]
+	email = paul.knopf@alliedbenefit.com
+	name = Paul Knopf
+{{- else }}
 [user]
 	email = pauldotknopf@gmail.com
 	name = Paul Knopf
+{{- end }}
 [alias]
     a   = commit --amend
     ara = commit --amend --reset-author --reuse-message HEAD
