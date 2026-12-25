@@ -61,6 +61,7 @@
 [credential]
 	helper = store
 [credential "https://dev.azure.com"]
+    helper =
 	helper = /usr/local/bin/git-credential-manager
     provider = generic
     credentialStore = gpg
@@ -68,5 +69,6 @@
     username = AlliedBenefitSystems
 {{- else }}
 [credential]
+    helper =
 	helper = /usr/local/share/gcm-core/git-credential-manager
 {{- end }}
