@@ -8,7 +8,7 @@ fi
 export HOMEBREW_NO_ENV_HINTS=1
 
 export PATH="$PATH:$HOME/.dotnet/tools"
-export PATH="$PATH:$HOME/bin/"
+export PATH="$PATH:$HOME/bin/:$HOME/.local/bin"
 
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:$HOME/.lmstudio/bin"

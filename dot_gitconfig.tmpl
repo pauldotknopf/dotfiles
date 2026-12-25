@@ -59,12 +59,14 @@
 	autoSetupRemote = true
 {{- if contains "alliedbenefit.com" .chezmoi.fqdnHostname }}
 [credential]
-	helper = 
 	helper = store
+[credential "https://dev.azure.com"]
+	helper = /usr/local/bin/git-credential-manager
+    provider = generic
+    credentialStore = gpg
+    useHttpPath = false
+    username = AlliedBenefitSystems
 {{- else }}
 [credential]
-	helper = 
 	helper = /usr/local/share/gcm-core/git-credential-manager
 {{- end }}
-[credential "https://dev.azure.com"]
-	useHttpPath = true
